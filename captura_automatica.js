@@ -1,5 +1,5 @@
 // Generado automáticamente por capturar_resultados.py — no editar a mano.
-// Última corrida: 2026-12-01T17:00:42-05:00
+// Última corrida: 2026-12-02T22:15:14-05:00
 window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-07-30,Extra de Colombia,9484
 2026-08-03,Cundinamarca,4757
@@ -3231,20 +3231,60 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-11-30,Sinuano Día,1246
 2026-11-30,Sinuano Noche,3762
 2026-11-30,Tolima,1253
+2026-12-01,Astro Luna,4582
 2026-12-01,Astro Sol,3377
 2026-12-01,Cafeterito Día,5601
+2026-12-01,Cafeterito Noche,1644
 2026-12-01,Chontico Millonario,0990
+2026-12-01,Chontico Noche,1669
+2026-12-01,Cruz Roja,3877
 2026-12-01,Dorado Mañana,6010
+2026-12-01,Dorado Noche,0713
 2026-12-01,Dorado Tarde,1678
 2026-12-01,El Motilon 1,3769
+2026-12-01,El Motilon 2,4527
 2026-12-01,El Pijao de Oro,8802
 2026-12-01,El saman de la suerte,7894
+2026-12-01,Huila,2171
 2026-12-01,La Antioqueñita 1,8719
 2026-12-01,La Antioqueñita 2,6017
 2026-12-01,La Caribeña 1,5568
+2026-12-01,La Caribeña 2,3866
 2026-12-01,La Culona Día,4778
+2026-12-01,La Culona Noche,6576
 2026-12-01,La Fantastica 1,1443
+2026-12-01,La Fantastica 2,0404
 2026-12-01,Paisita 1,7706
+2026-12-01,Paisita 2,7651
 2026-12-01,Pick 3 Día,0203
+2026-12-01,Pick 3 Noche,0713
 2026-12-01,Pick 4 Día,3854
-2026-12-01,Sinuano Día,2210`;
+2026-12-01,Pick 4 Noche,7104
+2026-12-01,Sinuano Día,2210
+2026-12-01,Sinuano Noche,3611
+2026-12-02,Astro Sol,4794
+2026-12-02,Cafeterito Día,9422
+2026-12-02,Cafeterito Noche,1496
+2026-12-02,Chontico Millonario,2860
+2026-12-02,Chontico Noche,6295
+2026-12-02,Dorado Mañana,1737
+2026-12-02,Dorado Noche,6983
+2026-12-02,Dorado Tarde,3400
+2026-12-02,El Motilon 1,9730
+2026-12-02,El Motilon 2,7886
+2026-12-02,El Pijao de Oro,8564
+2026-12-02,El saman de la suerte,3346
+2026-12-02,La Antioqueñita 1,1124
+2026-12-02,La Antioqueñita 2,5692
+2026-12-02,La Caribeña 1,7460
+2026-12-02,La Culona Día,4396
+2026-12-02,La Culona Noche,0641
+2026-12-02,La Fantastica 1,2352
+2026-12-02,La Fantastica 2,8855
+2026-12-02,Paisita 1,4487
+2026-12-02,Paisita 2,5812
+2026-12-02,Pick 3 Día,0869
+2026-12-02,Pick 3 Noche,0690
+2026-12-02,Pick 4 Día,3040
+2026-12-02,Pick 4 Noche,5741
+2026-12-02,Sinuano Día,9450`;
