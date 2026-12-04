@@ -1,5 +1,5 @@
 // Generado automáticamente por capturar_resultados.py — no editar a mano.
-// Última corrida: 2026-12-02T22:15:14-05:00
+// Última corrida: 2026-12-03T23:52:09-05:00
 window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-07-30,Extra de Colombia,9484
 2026-08-03,Cundinamarca,4757
@@ -3262,6 +3262,7 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-12-01,Pick 4 Noche,7104
 2026-12-01,Sinuano Día,2210
 2026-12-01,Sinuano Noche,3611
+2026-12-02,Astro Luna,0053
 2026-12-02,Astro Sol,4794
 2026-12-02,Cafeterito Día,9422
 2026-12-02,Cafeterito Noche,1496
@@ -3277,14 +3278,51 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-12-02,La Antioqueñita 1,1124
 2026-12-02,La Antioqueñita 2,5692
 2026-12-02,La Caribeña 1,7460
+2026-12-02,La Caribeña 2,7786
 2026-12-02,La Culona Día,4396
 2026-12-02,La Culona Noche,0641
 2026-12-02,La Fantastica 1,2352
 2026-12-02,La Fantastica 2,8855
+2026-12-02,Manizales,8057
+2026-12-02,Meta,6123
 2026-12-02,Paisita 1,4487
 2026-12-02,Paisita 2,5812
 2026-12-02,Pick 3 Día,0869
 2026-12-02,Pick 3 Noche,0690
 2026-12-02,Pick 4 Día,3040
 2026-12-02,Pick 4 Noche,5741
-2026-12-02,Sinuano Día,9450`;
+2026-12-02,Sinuano Día,9450
+2026-12-02,Sinuano Noche,8662
+2026-12-02,Valle,0058
+2026-12-03,Astro Luna,6058
+2026-12-03,Astro Sol,8678
+2026-12-03,Bogotá,3752
+2026-12-03,Cafeterito Día,1717
+2026-12-03,Cafeterito Noche,5382
+2026-12-03,Chontico Millonario,4921
+2026-12-03,Chontico Noche,7575
+2026-12-03,Dorado Mañana,5708
+2026-12-03,Dorado Noche,5141
+2026-12-03,Dorado Tarde,4494
+2026-12-03,El Motilon 1,6928
+2026-12-03,El Motilon 2,4892
+2026-12-03,El Pijao de Oro,8477
+2026-12-03,El saman de la suerte,9832
+2026-12-03,La Antioqueñita 1,5558
+2026-12-03,La Antioqueñita 2,3851
+2026-12-03,La Caribeña 1,2638
+2026-12-03,La Caribeña 2,9765
+2026-12-03,La Culona Día,4717
+2026-12-03,La Culona Noche,2676
+2026-12-03,La Fantastica 1,4667
+2026-12-03,La Fantastica 2,6705
+2026-12-03,Paisita 1,2682
+2026-12-03,Paisita 2,3394
+2026-12-03,Pick 3 Día,0300
+2026-12-03,Pick 3 Noche,0684
+2026-12-03,Pick 4 Día,2630
+2026-12-03,Pick 4 Noche,4906
+2026-12-03,Quindío,7990
+2026-12-03,Sinuano Día,4115
+2026-12-03,Sinuano Noche,6957
+2026-12-03,Super Chontico Noche Millonario,7694`;
