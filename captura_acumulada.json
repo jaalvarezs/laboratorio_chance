@@ -17686,8 +17686,23 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "Astro Luna",
+    "numero": "1716"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Astro Sol",
+    "numero": "1465"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "Cafeterito Día",
     "numero": "6852"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Cafeterito Noche",
+    "numero": "9396"
   },
   {
     "fecha": "2026-12-11",
@@ -17696,13 +17711,33 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "Chontico Noche",
+    "numero": "5368"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "Dorado Mañana",
     "numero": "6036"
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "Dorado Noche",
+    "numero": "3682"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Dorado Tarde",
+    "numero": "2111"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "El Motilon 1",
     "numero": "4918"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "El Motilon 2",
+    "numero": "9271"
   },
   {
     "fecha": "2026-12-11",
@@ -17721,8 +17756,18 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "La Antioqueñita 2",
+    "numero": "3946"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "La Caribeña 1",
     "numero": "9812"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "La Caribeña 2",
+    "numero": "2702"
   },
   {
     "fecha": "2026-12-11",
@@ -17731,8 +17776,23 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "La Culona Noche",
+    "numero": "5878"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "La Fantastica 1",
     "numero": "2130"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "La Fantastica 2",
+    "numero": "6537"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Lotería de Medellín",
+    "numero": "0233"
   },
   {
     "fecha": "2026-12-11",
@@ -17741,8 +17801,18 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "Paisita 2",
+    "numero": "6845"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "Pick 3 Día",
     "numero": "0097"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Pick 3 Noche",
+    "numero": "0924"
   },
   {
     "fecha": "2026-12-11",
@@ -17751,7 +17821,72 @@
   },
   {
     "fecha": "2026-12-11",
+    "loteria": "Pick 4 Noche",
+    "numero": "7457"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Risaralda",
+    "numero": "0880"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Santander",
+    "numero": "5148"
+  },
+  {
+    "fecha": "2026-12-11",
     "loteria": "Sinuano Día",
     "numero": "9905"
+  },
+  {
+    "fecha": "2026-12-11",
+    "loteria": "Sinuano Noche",
+    "numero": "8879"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Cafeterito Día",
+    "numero": "9311"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Chontico Millonario",
+    "numero": "2615"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Dorado Mañana",
+    "numero": "3046"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "El saman de la suerte",
+    "numero": "0587"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "La Antioqueñita 1",
+    "numero": "7370"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "La Fantastica 1",
+    "numero": "2943"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Paisita 1",
+    "numero": "8742"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Pick 3 Día",
+    "numero": "0992"
+  },
+  {
+    "fecha": "2026-12-12",
+    "loteria": "Pick 4 Día",
+    "numero": "8122"
   }
 ]
