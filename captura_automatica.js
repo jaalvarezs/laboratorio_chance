@@ -1,5 +1,5 @@
 // Generado automáticamente por capturar_resultados.py — no editar a mano.
-// Última corrida: 2026-12-16T09:57:18-05:00
+// Última corrida: 2026-12-21T06:17:49-05:00
 window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-07-30,Extra de Colombia,9484
 2026-08-03,Cundinamarca,4757
@@ -3688,4 +3688,156 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-12-15,Pick 4 Día,8270
 2026-12-15,Pick 4 Noche,0331
 2026-12-15,Sinuano Día,8163
-2026-12-15,Sinuano Noche,5333`;
+2026-12-15,Sinuano Noche,5333
+2026-12-16,Astro Luna,9931
+2026-12-16,Astro Sol,6212
+2026-12-16,Cafeterito Día,7929
+2026-12-16,Cafeterito Noche,1897
+2026-12-16,Chontico Millonario,7383
+2026-12-16,Chontico Noche,1599
+2026-12-16,Dorado Mañana,9867
+2026-12-16,Dorado Noche,0465
+2026-12-16,Dorado Tarde,9527
+2026-12-16,El Motilon 1,6038
+2026-12-16,El Motilon 2,6328
+2026-12-16,El Pijao de Oro,7660
+2026-12-16,El saman de la suerte,2459
+2026-12-16,La Antioqueñita 1,5370
+2026-12-16,La Antioqueñita 2,3588
+2026-12-16,La Caribeña 1,6089
+2026-12-16,La Caribeña 2,7503
+2026-12-16,La Culona Día,5514
+2026-12-16,La Culona Noche,5481
+2026-12-16,La Fantastica 1,7936
+2026-12-16,La Fantastica 2,6695
+2026-12-16,Manizales,7421
+2026-12-16,Meta,3192
+2026-12-16,Paisita 1,4700
+2026-12-16,Paisita 2,9888
+2026-12-16,Pick 3 Día,0854
+2026-12-16,Pick 3 Noche,0408
+2026-12-16,Pick 4 Día,1777
+2026-12-16,Pick 4 Noche,9821
+2026-12-16,Sinuano Día,3222
+2026-12-16,Sinuano Noche,9321
+2026-12-16,Valle,0173
+2026-12-17,Astro Luna,9402
+2026-12-17,Astro Sol,5285
+2026-12-17,Bogotá,0467
+2026-12-17,Cafeterito Día,0747
+2026-12-17,Cafeterito Noche,7146
+2026-12-17,Chontico Millonario,2593
+2026-12-17,Chontico Noche,8187
+2026-12-17,Dorado Mañana,5080
+2026-12-17,Dorado Noche,1616
+2026-12-17,Dorado Tarde,1390
+2026-12-17,El Motilon 1,2173
+2026-12-17,El Motilon 2,3827
+2026-12-17,El Pijao de Oro,3505
+2026-12-17,El saman de la suerte,7200
+2026-12-17,La Antioqueñita 1,1576
+2026-12-17,La Antioqueñita 2,5184
+2026-12-17,La Caribeña 1,5781
+2026-12-17,La Caribeña 2,7912
+2026-12-17,La Culona Día,4848
+2026-12-17,La Culona Noche,7366
+2026-12-17,La Fantastica 1,6721
+2026-12-17,La Fantastica 2,6828
+2026-12-17,Paisita 1,1586
+2026-12-17,Paisita 2,6111
+2026-12-17,Pick 3 Día,0865
+2026-12-17,Pick 3 Noche,0992
+2026-12-17,Pick 4 Día,5826
+2026-12-17,Pick 4 Noche,3355
+2026-12-17,Quindío,9795
+2026-12-17,Sinuano Día,0108
+2026-12-17,Sinuano Noche,1070
+2026-12-17,Super Chontico Noche Millonario,8543
+2026-12-18,Astro Luna,5387
+2026-12-18,Astro Sol,9914
+2026-12-18,Cafeterito Día,4987
+2026-12-18,Cafeterito Noche,5127
+2026-12-18,Chontico Millonario,5719
+2026-12-18,Chontico Noche,0313
+2026-12-18,Dorado Mañana,9882
+2026-12-18,Dorado Noche,1757
+2026-12-18,Dorado Tarde,6151
+2026-12-18,El Motilon 1,4431
+2026-12-18,El Motilon 2,0765
+2026-12-18,El Pijao de Oro,0517
+2026-12-18,El saman de la suerte,4144
+2026-12-18,La Antioqueñita 1,9931
+2026-12-18,La Antioqueñita 2,9624
+2026-12-18,La Caribeña 1,1345
+2026-12-18,La Caribeña 2,8217
+2026-12-18,La Culona Día,2144
+2026-12-18,La Culona Noche,6745
+2026-12-18,La Fantastica 1,1638
+2026-12-18,La Fantastica 2,7037
+2026-12-18,Lotería de Medellín,2116
+2026-12-18,Paisita 1,0175
+2026-12-18,Paisita 2,5115
+2026-12-18,Pick 3 Día,0495
+2026-12-18,Pick 3 Noche,0926
+2026-12-18,Pick 4 Día,2534
+2026-12-18,Pick 4 Noche,0909
+2026-12-18,Risaralda,0790
+2026-12-18,Santander,0204
+2026-12-18,Sinuano Día,4819
+2026-12-18,Sinuano Noche,4114
+2026-12-19,Astro Luna,5379
+2026-12-19,Astro Sol,9399
+2026-12-19,Boyacá,4406
+2026-12-19,Cafeterito Día,5657
+2026-12-19,Cafeterito Noche,7732
+2026-12-19,Cauca,1797
+2026-12-19,Chontico Millonario,5932
+2026-12-19,Chontico Noche,6579
+2026-12-19,Dorado Mañana,0288
+2026-12-19,Dorado Noche,1829
+2026-12-19,Dorado Tarde,9719
+2026-12-19,El Motilon 1,5852
+2026-12-19,El Motilon 2,7323
+2026-12-19,El Pijao de Oro,8228
+2026-12-19,El saman de la suerte,1006
+2026-12-19,La Antioqueñita 1,7806
+2026-12-19,La Antioqueñita 2,5158
+2026-12-19,La Caribeña 1,0273
+2026-12-19,La Caribeña 2,8539
+2026-12-19,La Culona Día,8894
+2026-12-19,La Culona Noche,0435
+2026-12-19,La Fantastica 1,7087
+2026-12-19,La Fantastica 2,6332
+2026-12-19,Paisita 1,2671
+2026-12-19,Paisita 2,2687
+2026-12-19,Paisita 3,7966
+2026-12-19,Pick 3 Día,0448
+2026-12-19,Pick 3 Noche,0705
+2026-12-19,Pick 4 Día,4913
+2026-12-19,Pick 4 Noche,4731
+2026-12-19,Sinuano Día,3851
+2026-12-19,Sinuano Noche,2442
+2026-12-20,Astro Luna,7844
+2026-12-20,Cafeterito Noche,2937
+2026-12-20,Chontico Millonario,6436
+2026-12-20,Chontico Noche,5615
+2026-12-20,Dorado Noche,5882
+2026-12-20,El Motilon 1,5727
+2026-12-20,El Motilon 2,7301
+2026-12-20,El Pijao de Oro,9944
+2026-12-20,El saman de la suerte,2930
+2026-12-20,La Antioqueñita 1,9174
+2026-12-20,La Antioqueñita 2,0185
+2026-12-20,La Caribeña 1,7241
+2026-12-20,La Caribeña 2,7893
+2026-12-20,La Culona Día,9154
+2026-12-20,La Culona Noche,1205
+2026-12-20,La Fantastica 2,9719
+2026-12-20,Paisita 1,6655
+2026-12-20,Paisita 2,0128
+2026-12-20,Pick 3 Día,0834
+2026-12-20,Pick 3 Noche,0642
+2026-12-20,Pick 4 Día,6619
+2026-12-20,Pick 4 Noche,5572
+2026-12-20,Sinuano Día,5814
+2026-12-20,Sinuano Noche,1849`;
