@@ -1,5 +1,5 @@
 // Generado automáticamente por capturar_resultados.py — no editar a mano.
-// Última corrida: 2026-12-22T05:53:06-05:00
+// Última corrida: 2026-12-23T06:00:19-05:00
 window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-07-30,Extra de Colombia,9484
 2026-08-03,Cundinamarca,4757
@@ -3871,4 +3871,36 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-12-21,Pick 4 Noche,4597
 2026-12-21,Sinuano Día,6481
 2026-12-21,Sinuano Noche,7069
-2026-12-21,Tolima,6729`;
+2026-12-21,Tolima,6729
+2026-12-22,Astro Luna,8393
+2026-12-22,Astro Sol,5788
+2026-12-22,Cafeterito Día,0216
+2026-12-22,Cafeterito Noche,0982
+2026-12-22,Chontico Millonario,5236
+2026-12-22,Chontico Noche,6894
+2026-12-22,Cruz Roja,8843
+2026-12-22,Dorado Mañana,6018
+2026-12-22,Dorado Noche,8859
+2026-12-22,Dorado Tarde,0762
+2026-12-22,El Motilon 1,7647
+2026-12-22,El Motilon 2,0767
+2026-12-22,El Pijao de Oro,7378
+2026-12-22,El saman de la suerte,9321
+2026-12-22,Huila,9176
+2026-12-22,La Antioqueñita 1,3124
+2026-12-22,La Antioqueñita 2,7046
+2026-12-22,La Caribeña 1,1068
+2026-12-22,La Caribeña 2,5214
+2026-12-22,La Culona Día,5196
+2026-12-22,La Culona Noche,9143
+2026-12-22,La Fantastica 1,9190
+2026-12-22,La Fantastica 2,2516
+2026-12-22,Paisita 1,2887
+2026-12-22,Paisita 2,6994
+2026-12-22,Pick 3 Día,0574
+2026-12-22,Pick 3 Noche,0662
+2026-12-22,Pick 4 Día,9982
+2026-12-22,Pick 4 Noche,3333
+2026-12-22,Quindío,4836
+2026-12-22,Sinuano Día,0953
+2026-12-22,Sinuano Noche,3986`;
