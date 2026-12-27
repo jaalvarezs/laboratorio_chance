@@ -1,5 +1,5 @@
 // Generado automáticamente por capturar_resultados.py — no editar a mano.
-// Última corrida: 2026-12-25T06:11:31-05:00
+// Última corrida: 2026-12-27T05:46:51-05:00
 window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-07-30,Extra de Colombia,9484
 2026-08-03,Cundinamarca,4757
@@ -3969,4 +3969,60 @@ window.CAPTURA_AUTOMATICA_CHANCE = `fecha,loteria,numero
 2026-12-24,Santander,4262
 2026-12-24,Sinuano Día,0606
 2026-12-24,Sinuano Noche,4940
-2026-12-24,Super Chontico Noche Millonario,1930`;
+2026-12-24,Super Chontico Noche Millonario,1930
+2026-12-25,Astro Luna,3932
+2026-12-25,Cafeterito Noche,9534
+2026-12-25,Chontico Millonario,0239
+2026-12-25,Chontico Noche,9818
+2026-12-25,Dorado Noche,9992
+2026-12-25,El Motilon 1,3489
+2026-12-25,El Motilon 2,8909
+2026-12-25,El Pijao de Oro,7330
+2026-12-25,El saman de la suerte,5572
+2026-12-25,La Antioqueñita 1,2045
+2026-12-25,La Antioqueñita 2,1817
+2026-12-25,La Caribeña 1,8279
+2026-12-25,La Caribeña 2,9426
+2026-12-25,La Culona Noche,8410
+2026-12-25,La Fantastica 2,2825
+2026-12-25,Paisita 1,5154
+2026-12-25,Paisita 2,5876
+2026-12-25,Pick 3 Día,0953
+2026-12-25,Pick 3 Noche,0299
+2026-12-25,Pick 4 Día,5401
+2026-12-25,Pick 4 Noche,5281
+2026-12-25,Sinuano Día,2531
+2026-12-25,Sinuano Noche,5237
+2026-12-26,Astro Luna,2676
+2026-12-26,Astro Sol,9927
+2026-12-26,Boyacá,3996
+2026-12-26,Cafeterito Día,2046
+2026-12-26,Cafeterito Noche,1366
+2026-12-26,Cauca,0017
+2026-12-26,Chontico Millonario,3648
+2026-12-26,Chontico Noche,2075
+2026-12-26,Dorado Mañana,7861
+2026-12-26,Dorado Noche,9519
+2026-12-26,Dorado Tarde,0444
+2026-12-26,El Motilon 1,7139
+2026-12-26,El Motilon 2,6849
+2026-12-26,El Pijao de Oro,5267
+2026-12-26,El saman de la suerte,3758
+2026-12-26,La Antioqueñita 1,9108
+2026-12-26,La Antioqueñita 2,2335
+2026-12-26,La Caribeña 1,7370
+2026-12-26,La Caribeña 2,9134
+2026-12-26,La Culona Día,2526
+2026-12-26,La Culona Noche,1627
+2026-12-26,La Fantastica 1,9265
+2026-12-26,La Fantastica 2,1874
+2026-12-26,Lotería de Medellín,4667
+2026-12-26,Paisita 1,2529
+2026-12-26,Paisita 2,7611
+2026-12-26,Paisita 3,3684
+2026-12-26,Pick 3 Día,0650
+2026-12-26,Pick 3 Noche,0669
+2026-12-26,Pick 4 Día,7906
+2026-12-26,Pick 4 Noche,1237
+2026-12-26,Sinuano Día,8519
+2026-12-26,Sinuano Noche,1282`;
